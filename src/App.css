@@ -1,0 +1,42 @@
+ .todo-container{
+    background-color:darkturquoise;
+    height:500px;
+ }
+
+ .todo{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .todo h1{
+    font-weight: bold;
+    font-size:25px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#ffffff;
+ }
+
+ .todo-input{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+
+ }
+
+ .todo-input button{
+    background-color:black;
+    color:#ffffff;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:20px;
+ }
+
+ .todo-list{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .todo-list  table{
+   background-color: #ffffff;
+ }
